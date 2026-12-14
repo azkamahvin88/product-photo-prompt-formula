@@ -1,3 +1,5 @@
+"""Write the product-photo prompt formula entry to entry.txt."""
+
 import os
 
 ENTRY = """FORMULA: Studio e-commerce photo of [product, material, color], centered on [surface] against seamless [background], [lighting + fill/rim], shot at [camera angle] with [lens + aperture], [style/mood], true-to-life color, sharp label and texture, soft shadow, negative space, square crop. Avoid: hands, props, clutter, warped text, glare hiding label.
